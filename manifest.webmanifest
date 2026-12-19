@@ -1,0 +1,9 @@
+{
+  "name": "AGV ISHWAR Manpower Manager",
+  "short_name": "AGV Ishwar",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f3f6fb",
+  "theme_color": "#193b32",
+  "description": "Personnel and service record management"
+}
